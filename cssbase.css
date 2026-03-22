@@ -1,0 +1,16 @@
+:root{
+  --main-bg:#F0E6FF;
+  --accent:#C7B8EA;
+  --text:#333;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--main-bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:1rem;background:var(--accent);color:#fff;text-align:center}
+#album-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem;padding:1rem}
+.album-card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+.album-card img{width:100%;display:block}
+.album-card h3{padding:.5rem;font-size:.9rem;text-align:center}
+#photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;padding:.5rem}
+@media(min-width:768px){#photo-grid{grid-template-columns:repeat(4,1fr)}}
+.photo img{width:100%;display:block;border-radius:4px}
+.photo p{font-size:.75rem;text-align:center;margin:.3rem 0}
